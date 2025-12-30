@@ -6,7 +6,8 @@ async function main() {
 
     try {
         const result = await selectModel();
-        process.stdout.write(JSON.stringify(result, null, 2) + "\n")
+        // process.stdout.write(JSON.stringify(result, null, 2) + "\n")
+        console.log(result);
 
     }
     catch (err) {
